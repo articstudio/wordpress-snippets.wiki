@@ -1,5 +1,4 @@
-# Wordpress snippets
-Welcome to the wordpress-snippets wiki!
+Welcome to the wordpress-snippets wiki by [Artic studio](https://github.com/articstudio)
 
 ## Index
 * **[Wordpress Core](https://github.com/articstudio/wordpress-snippets/wiki/Wordpress-Core)**
