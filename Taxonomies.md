@@ -1,0 +1,1 @@
+* [Filter package rates methods by products categories](https://github.com/articstudio/wordpress-snippets/blob/master/Snippets/Wordpress%20Plugins/Woocommerce/Taxonomies/FilterPackageRatesMethodsByProductsCategories.php)
