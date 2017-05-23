@@ -1,1 +1,5 @@
 * [Filter package rates methods by products categories](https://github.com/articstudio/wordpress-snippets/blob/master/Snippets/Wordpress%20Plugins/Woocommerce/Taxonomies/FilterPackageRatesMethodsByProductsCategories.php)
+* [Register taxonomy product brand](https://github.com/articstudio/wordpress-snippets/blob/master/Snippets/Wordpress%20Plugins/Woocommerce/Taxonomies/RegisterTaxonomyProductBrand.php)
+* [Show tag brand in product summary](https://github.com/articstudio/wordpress-snippets/blob/master/Snippets/Wordpress%20Plugins/Woocommerce/Taxonomies/ShowBrandInProductSummary.php)
+* [Show only direct childs on tax](https://github.com/articstudio/wordpress-snippets/blob/master/Snippets/Wordpress%20Plugins/Woocommerce/Taxonomies/ShowOnlyDirectChilds.php)
+* [Show tag sold out in product summary](https://github.com/articstudio/wordpress-snippets/blob/master/Snippets/Wordpress%20Plugins/Woocommerce/Taxonomies/ShowSoldOutInProductSummary.php)
