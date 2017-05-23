@@ -4,3 +4,5 @@
     * [Wordpress API](https://github.com/articstudio/wordpress-snippets/wiki/Wordpress-API)
 * [Wordpress Plugins](https://github.com/articstudio/wordpress-snippets/wiki/Wordpress-Plugins)
     * [Woocommerce](https://github.com/articstudio/wordpress-snippets/wiki/Woocommerce)
+         *[Taxonomies](https://github.com/articstudio/wordpress-snippets/wiki/Taxonomies)
+
